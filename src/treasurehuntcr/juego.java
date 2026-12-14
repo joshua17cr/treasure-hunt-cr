@@ -209,7 +209,7 @@ public class juego {
         return alias;
     }
 
-   /* // ==================== RANKING BURBUJA ====================
+    // ==================== RANKING BURBUJA ====================
     private void mostrarMenuRanking() {
         if (cantidadJugadores == 0) {
             System.out.println("No hay jugadores registrados para mostrar el ranking.");
@@ -284,7 +284,6 @@ public class juego {
                 return jugador.getMejorPuntaje();
         }
     }
-*/
   /*  // ==================== PARTIDA ====================
     private void iniciarFlujoPartida() {
         if (cantidadJugadores == 0) {
