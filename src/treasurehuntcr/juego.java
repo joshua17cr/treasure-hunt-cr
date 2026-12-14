@@ -284,7 +284,7 @@ public class juego {
                 return jugador.getMejorPuntaje();
         }
     }
-  /*  // ==================== PARTIDA ====================
+   // ==================== PARTIDA ====================
     private void iniciarFlujoPartida() {
         if (cantidadJugadores == 0) {
             System.out.println("Debe registrar al menos un jugador antes de iniciar una partida.");
@@ -460,7 +460,7 @@ public class juego {
         System.out.println("PUNTAJE FINAL: " + puntajeFinal);
         System.out.println("===========================================");
     }
-*/
+
     private void mostrarInstrucciones() {
         System.out.println("\n--- INSTRUCCIONES DEL JUEGO ---");
         System.out.println("1. Registra un jugador con un alias único y selecciona tu código para iniciar.");
