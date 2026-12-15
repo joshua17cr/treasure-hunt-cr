@@ -1,5 +1,5 @@
 TREASURE HUNT CR
-Autor: Joshua Umana
+Autor: Joshua Umaña
 Curso: Programacion I - Universidad Latina de Costa Rica (Sede Perez Zeledon)
 Repositorio: https://github.com/joshua17cr/treasure-hunt-cr.git
 
